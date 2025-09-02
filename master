@@ -1,0 +1,12 @@
+providers "aws" {
+ region = "us-east-1"
+}
+
+resource "my_ec2" "ec2_instance" {
+  ami-id = "nhhhbsb0029929039"
+  instance_type = "t3.medium"
+  tags = {
+   name "ec2_instance"
+  }
+}
+ 
